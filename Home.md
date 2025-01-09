@@ -1,2 +1,2 @@
 Welcome to the scrape wiki!
-![Alt text here](dags.drawio.svg)
+<img src="https://github.com/chaonanwang-zeal/scrape/blob/main/dags.drawio.svg">
